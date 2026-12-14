@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "tasknote": {
+      "command": "C:\\Users\\<YOUR_USER>\\AppData\\Local\\Programs\\TaskNote\\tasknote-desktop.exe",
+      "args": ["--mcp"]
+    }
+  }
+}

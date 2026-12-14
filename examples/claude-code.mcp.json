@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "tasknote": {
+      "command": "tasknote-desktop.exe",
+      "args": ["--mcp"]
+    }
+  }
+}
